@@ -4,9 +4,9 @@
 import json
 from openai import OpenAI
 
-api_key = "xxxxxxxx"
+api_key = ""
 base_url = "http://region-9.autodl.pro:19929/model"
-path = "Intern-S1"
+path = "hmgptv3-agent"
 question = "你好"
 
 client = OpenAI(
